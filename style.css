@@ -1,0 +1,16 @@
+:root { --night: #1C142B; --plum: #2B1E3F; --rim: #4A3866; --cream: #F4EBDD; --amber: #F2B544; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--night); color: var(--cream); font: 18px/1.65 Georgia, "Times New Roman", serif; }
+header { text-align: center; padding: 48px 20px 28px; }
+header img { width: 120px; height: 120px; border-radius: 50%; border: 3px solid var(--rim); }
+header h1 { margin: 14px 0 4px; font-size: 40px; }
+header .tag { color: var(--amber); font-style: italic; margin: 0; }
+nav { text-align: center; padding-bottom: 8px; }
+nav a { color: var(--cream); margin: 0 12px; text-decoration: none; border-bottom: 1px solid var(--rim); }
+nav a:hover, nav a[aria-current] { color: var(--amber); border-color: var(--amber); }
+main { max-width: 760px; margin: 0 auto; padding: 24px 22px 64px; }
+main h2 { color: var(--amber); font-size: 28px; margin-top: 0; }
+main h3 { font-size: 20px; margin-bottom: 4px; }
+a { color: var(--amber); }
+.card { background: var(--plum); border: 1px solid var(--rim); border-radius: 14px; padding: 22px 26px; }
+footer { text-align: center; color: #b9a9cf; font-size: 14px; padding: 0 20px 40px; }
